@@ -9,27 +9,26 @@
   <!-- Load Inter Google Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1450303070153323');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1450303070153323&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1450303070153323');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1450303070153323&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
   <style>
-    /* Base Page & Font Setup */
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     }
@@ -38,87 +37,127 @@ src="https://www.facebook.com/tr?id=1450303070153323&ev=PageView&noscript=1"
       margin: 0;
       padding: 0;
       min-height: 100vh;
-      background-color: #070e17;
-      background-image: radial-gradient(circle at 50% 0%, #10243d 0%, #070e17 75%);
+      background-color: #040911;
       display: flex;
       align-items: center;
       justify-content: center;
       color: #ffffff;
       overflow-x: hidden;
-    }
-
-    /* Main Card Container matching exact screenshot proportions & dark navy gradient */
-    .landing-card {
-      width: 100%;
-      max-width: 440px;
-      background: linear-gradient(180deg, #12243b 0%, #0d1a2b 45%, #0b1623 100%);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 26px;
-      box-shadow:
-        0 25px 60px rgba(0, 0, 0, 0.65),
-        inset 0 1px 0 rgba(255, 255, 255, 0.09);
       position: relative;
+    }
+
+    /* Animated Aurora Mesh Background */
+    .bg-mesh {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
       overflow: hidden;
-      animation: cardEntrance 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-
-    /* Staggered Entrance Keyframes */
-    @keyframes cardEntrance {
-      0% {
-        opacity: 0;
-        transform: translateY(22px) scale(0.97);
-      }
-      100% {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-      }
-    }
-
-    @keyframes fadeSlideUp {
-      0% {
-        opacity: 0;
-        transform: translateY(14px);
-      }
-      100% {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .anim-stagger-1 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.10s both; }
-    .anim-stagger-2 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both; }
-    .anim-stagger-3 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.25s both; }
-    .anim-stagger-4 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.32s both; }
-    .anim-stagger-5 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.38s both; }
-    .anim-stagger-6 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.45s both; }
-    .anim-stagger-7 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.52s both; }
-    .anim-stagger-8 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.58s both; }
-    .anim-stagger-9 { animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.64s both; }
-
-    /* Subtle Ambient Floating Particles inside the card */
-    .particle {
-      position: absolute;
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: rgba(56, 189, 248, 0.4);
-      box-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
       pointer-events: none;
-      animation: floatParticle 5.5s ease-in-out infinite;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(56, 189, 248, 0.16), transparent 42%),
+        radial-gradient(circle at 82% 88%, rgba(34, 197, 94, 0.12), transparent 40%),
+        radial-gradient(circle at 50% 45%, rgba(37, 99, 235, 0.10), transparent 55%),
+        #040911;
     }
 
-    @keyframes floatParticle {
-      0%, 100% {
-        transform: translateY(0px) translateX(0px) scale(1);
-        opacity: 0.3;
-      }
-      50% {
-        transform: translateY(-11px) translateX(3px) scale(1.25);
-        opacity: 0.8;
-      }
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 38px 38px;
+      mask-image: radial-gradient(circle at 50% 45%, black 35%, transparent 85%);
     }
 
-    /* Profile Avatar Ring Assembly */
+    .aurora-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(75px);
+      opacity: 0.42;
+      animation: orbFloat 10s ease-in-out infinite alternate;
+    }
+    .orb-1 { width: 320px; height: 320px; top: -80px; left: -60px; background: #0ea5e9; }
+    .orb-2 { width: 280px; height: 280px; bottom: -60px; right: -40px; background: #22c55e; animation-delay: -4s; }
+    .orb-3 { width: 240px; height: 240px; top: 45%; left: 55%; background: #3b82f6; opacity: 0.25; animation-delay: -7s; }
+
+    @keyframes orbFloat {
+      0% { transform: translate(0px, 0px) scale(1); }
+      100% { transform: translate(28px, 22px) scale(1.12); }
+    }
+
+    /* High-End Glassmorphic Landing Card */
+    .landing-card {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 444px;
+      background: linear-gradient(165deg, rgba(16, 33, 56, 0.88) 0%, rgba(10, 21, 36, 0.94) 55%, rgba(7, 14, 24, 0.96) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 28px;
+      backdrop-filter: blur(22px);
+      box-shadow:
+        0 30px 75px rgba(0, 0, 0, 0.72),
+        0 0 0 1px rgba(56, 189, 248, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      overflow: hidden;
+      animation: cardEnter 0.48s cubic-bezier(0.16, 1, 0.3, 1) both;
+      --mx: 50%;
+      --my: 0%;
+    }
+
+    /* Dynamic Pointer Spotlight Layer */
+    .landing-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(360px circle at var(--mx) var(--my), rgba(56, 189, 248, 0.13), transparent 55%);
+      z-index: 1;
+      transition: opacity 0.25s ease;
+    }
+
+    /* Animated Top Rim Glow */
+    .landing-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 12%;
+      right: 12%;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, #38bdf8, #22c55e, transparent);
+      opacity: 0.9;
+      z-index: 2;
+    }
+
+    .card-inner {
+      position: relative;
+      z-index: 3;
+    }
+
+    @keyframes cardEnter {
+      0% { opacity: 0; transform: translateY(18px) scale(0.96); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes fastSlideUp {
+      0% { opacity: 0; transform: translateY(12px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .anim-1 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.04s both; }
+    .anim-2 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both; }
+    .anim-3 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both; }
+    .anim-4 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both; }
+    .anim-5 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.20s both; }
+    .anim-6 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both; }
+    .anim-7 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.28s both; }
+    .anim-8 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.32s both; }
+    .anim-9 { animation: fastSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) 0.36s both; }
+
+    /* Dual-Ring High-End Avatar */
     .avatar-wrapper {
       position: relative;
       width: 158px;
@@ -129,13 +168,24 @@ src="https://www.facebook.com/tr?id=1450303070153323&ev=PageView&noscript=1"
       margin: 0 auto;
     }
 
-    /* Outer subtle dashed circular ring */
-    .avatar-dashed-ring {
+    .avatar-orbit-outer {
       position: absolute;
       inset: 0;
       border-radius: 50%;
-      border: 1px dashed rgba(56, 189, 248, 0.32);
-      animation: spinSlow 24s linear infinite;
+      border: 1px dashed rgba(56, 189, 248, 0.42);
+      animation: spinSlow 14s linear infinite;
+    }
+
+    .avatar-orbit-dot {
+      position: absolute;
+      top: -3px;
+      left: 50%;
+      width: 6px;
+      height: 6px;
+      margin-left: -3px;
+      border-radius: 50%;
+      background: #38bdf8;
+      box-shadow: 0 0 10px #38bdf8, 0 0 18px #38bdf8;
     }
 
     @keyframes spinSlow {
@@ -143,106 +193,76 @@ src="https://www.facebook.com/tr?id=1450303070153323&ev=PageView&noscript=1"
       to { transform: rotate(360deg); }
     }
 
-    /* Glowing Gradient Ring (Yellow/Gold -> Green -> Cyan/Blue) with subtle rotation & glow pulse */
     .avatar-gradient-ring {
       position: relative;
-      width: 142px;
-      height: 142px;
+      width: 140px;
+      height: 140px;
       border-radius: 50%;
       padding: 3.5px;
-      background: conic-gradient(
-        from 145deg,
-        #22c55e 0deg,
-        #38bdf8 95deg,
-        #2563eb 190deg,
-        #eab308 280deg,
-        #22c55e 360deg
-      );
-      box-shadow:
-        0 0 24px rgba(34, 197, 94, 0.22),
-        0 0 32px rgba(56, 189, 248, 0.2);
+      background: conic-gradient(from 0deg, #22c55e, #38bdf8, #3b82f6, #eab308, #22c55e);
       display: flex;
       align-items: center;
       justify-content: center;
-      animation: ringGlowPulse 4s ease-in-out infinite;
+      animation: ringPulse 2.8s ease-in-out infinite;
     }
 
-    @keyframes ringGlowPulse {
-      0%, 100% {
-        box-shadow:
-          0 0 22px rgba(34, 197, 94, 0.22),
-          0 0 30px rgba(56, 189, 248, 0.2);
-      }
-      50% {
-        box-shadow:
-          0 0 30px rgba(34, 197, 94, 0.38),
-          0 0 42px rgba(56, 189, 248, 0.35);
-      }
+    @keyframes ringPulse {
+      0%, 100% { box-shadow: 0 0 22px rgba(34, 197, 94, 0.28), 0 0 38px rgba(56, 189, 248, 0.22); }
+      50% { box-shadow: 0 0 34px rgba(34, 197, 94, 0.48), 0 0 54px rgba(56, 189, 248, 0.38); }
     }
 
-    /* Inner dark gap between gradient ring and photo */
     .avatar-inner-gap {
       width: 100%;
       height: 100%;
       border-radius: 50%;
-      background-color: #0e1d30;
-      padding: 3px;
+      background-color: #0b1829;
+      padding: 3.5px;
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
-    /* Circular Profile Photo (130px diameter) */
     .avatar-img {
-      width: 130px;
-      height: 130px;
+      width: 126px;
+      height: 126px;
       border-radius: 50%;
       object-fit: cover;
       display: block;
       background-color: #162a45;
-      transition: transform 0.35s ease;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .avatar-wrapper:hover .avatar-img {
-      transform: scale(1.03);
-    }
+    .avatar-wrapper:hover .avatar-img { transform: scale(1.05); }
 
-    /* Bottom-right glowing green status indicator dot with heartbeat pulse */
     .status-dot {
       position: absolute;
       bottom: 13px;
       right: 17px;
-      width: 16px;
-      height: 16px;
+      width: 17px;
+      height: 17px;
       border-radius: 50%;
       background-color: #22c55e;
-      border: 3px solid #0e1d30;
-      box-shadow: 0 0 12px rgba(34, 197, 94, 0.85);
+      border: 3px solid #0b1829;
       z-index: 10;
-      animation: statusHeartbeat 2.2s ease-in-out infinite;
+      animation: liveBeacon 1.6s ease-out infinite;
     }
 
-    @keyframes statusHeartbeat {
-      0%, 100% {
-        transform: scale(1);
-        box-shadow: 0 0 10px rgba(34, 197, 94, 0.8);
-      }
-      50% {
-        transform: scale(1.16);
-        box-shadow: 0 0 18px rgba(34, 197, 94, 1);
-      }
+    @keyframes liveBeacon {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.75); }
+      70% { box-shadow: 0 0 0 9px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
     }
 
-    /* DAILY UPDATES Badge Pill */
+    /* Live Pill */
     .updates-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 16px;
+      padding: 6px 15px;
       border-radius: 9999px;
-      background: rgba(16, 36, 61, 0.75);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      background: rgba(14, 31, 53, 0.8);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
 
     .updates-pill-dot {
@@ -250,50 +270,107 @@ src="https://www.facebook.com/tr?id=1450303070153323&ev=PageView&noscript=1"
       height: 7px;
       border-radius: 50%;
       background-color: #22c55e;
-      box-shadow: 0 0 8px #22c55e;
-      animation: dotPulse 1.8s ease-in-out infinite;
+      box-shadow: 0 0 9px #22c55e;
+      animation: dotBlink 1.2s ease-in-out infinite;
     }
 
-    @keyframes dotPulse {
-      0%, 100% {
-        opacity: 1;
-        transform: scale(1);
-      }
-      50% {
-        opacity: 0.45;
-        transform: scale(0.82);
-      }
+    @keyframes dotBlink {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
     }
 
-    /* Main Title with Soft White/Cyan Outer Glow */
+    /* Metallic Gradient Title */
     .main-heading {
-      font-size: 1.85rem;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-      color: #ffffff;
+      font-size: 1.92rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
-      text-shadow:
-        0 0 18px rgba(255, 255, 255, 0.38),
-        0 0 32px rgba(56, 189, 248, 0.28);
-      line-height: 1.15;
+      background: linear-gradient(180deg, #ffffff 0%, #e0f2fe 58%, #7dd3fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 0 18px rgba(56, 189, 248, 0.32));
+      line-height: 1.12;
     }
 
-    /* Outer Halo Wrapper for CTA Button */
+    /* Anti-Bot Box */
+    .antibot-box {
+      background: rgba(11, 24, 41, 0.86);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 16px;
+      padding: 11px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .antibot-box.verified {
+      border-color: rgba(34, 197, 94, 0.65);
+      background: rgba(14, 42, 36, 0.78);
+      box-shadow: 0 0 22px rgba(34, 197, 94, 0.16);
+    }
+
+    .antibot-tick-btn {
+      width: 28px;
+      height: 28px;
+      min-width: 28px;
+      border-radius: 9px;
+      border: 1.5px solid rgba(148, 163, 184, 0.6);
+      background: rgba(4, 10, 18, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .antibot-tick-btn:hover {
+      border-color: #38bdf8;
+      transform: scale(1.06);
+    }
+
+    .antibot-tick-btn.checked {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      border-color: #22c55e;
+      box-shadow: 0 0 16px rgba(34, 197, 94, 0.6);
+    }
+
+    .antibot-tick-btn.verifying {
+      border-color: #38bdf8;
+      border-top-color: transparent;
+      border-radius: 50%;
+      animation: spinTick 0.65s linear infinite;
+    }
+
+    @keyframes spinTick {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .hp-field {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* High-End CTA Button */
     .cta-outer-halo {
-      padding: 7px;
+      padding: 6px;
       border-radius: 9999px;
-      background: rgba(50, 168, 246, 0.08);
-      border: 1px solid rgba(56, 189, 248, 0.12);
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease, border-color 0.25s ease;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(34, 197, 94, 0.08));
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
     }
 
     .cta-outer-halo:hover {
       transform: translateY(-2px);
-      background: rgba(50, 168, 246, 0.14);
-      border-color: rgba(56, 189, 248, 0.28);
+      border-color: rgba(56, 189, 248, 0.45);
     }
 
-    /* Primary Telegram Sky-Blue Button with Shimmer Sweep */
     .telegram-cta-btn {
       position: relative;
       overflow: hidden;
@@ -302,434 +379,611 @@ src="https://www.facebook.com/tr?id=1450303070153323&ev=PageView&noscript=1"
       justify-content: center;
       gap: 11px;
       width: 100%;
-      padding: 14px 22px;
+      padding: 14.5px 22px;
       border-radius: 9999px;
-      background: linear-gradient(180deg, #38b2ff 0%, #2ca3f2 100%);
+      background: linear-gradient(90deg, #0ea5e9 0%, #38bdf8 50%, #2563eb 100%);
+      background-size: 200% 100%;
       color: #ffffff;
-      font-weight: 700;
-      font-size: 1.02rem;
+      font-weight: 800;
+      font-size: 1.01rem;
       letter-spacing: 0.01em;
-      text-decoration: none;
-      box-shadow:
-        0 8px 24px rgba(44, 163, 242, 0.35),
-        inset 0 1px 1px rgba(255, 255, 255, 0.35);
-      animation: pulseCta 3s ease-in-out infinite;
-      transition: filter 0.2s ease, transform 0.15s ease;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(14, 165, 233, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.45);
+      animation: gradientShift 3s ease infinite;
+      transition: transform 0.15s ease, opacity 0.2s ease, filter 0.2s ease;
     }
 
-    /* Shimmer light sweep across CTA button */
+    .telegram-cta-btn.is-locked {
+      opacity: 0.68;
+      filter: grayscale(0.28);
+      animation: none;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
     .telegram-cta-btn::after {
       content: '';
       position: absolute;
       top: 0;
       left: -120%;
-      width: 70%;
+      width: 60%;
       height: 100%;
-      background: linear-gradient(
-        105deg,
-        transparent 20%,
-        rgba(255, 255, 255, 0.35) 50%,
-        transparent 80%
-      );
+      background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.42) 50%, transparent 80%);
       transform: skewX(-20deg);
-      animation: shimmerSweep 3.8s ease-in-out infinite;
+      animation: shimmerFast 2.6s ease-in-out infinite;
       pointer-events: none;
     }
 
-    @keyframes shimmerSweep {
-      0%, 55% {
-        left: -120%;
-      }
-      100% {
-        left: 160%;
-      }
+    @keyframes shimmerFast {
+      0%, 45% { left: -120%; }
+      100% { left: 165%; }
     }
 
-    .telegram-cta-btn:hover {
-      filter: brightness(1.06);
-    }
+    .telegram-cta-btn:active { transform: scale(0.98); }
+    .telegram-cta-btn:hover .cta-arrow { transform: translateX(5px); }
+    .cta-arrow { display: inline-block; transition: transform 0.2s ease; }
 
-    .telegram-cta-btn:hover .cta-arrow {
-      transform: translateX(4px);
-    }
-
-    .cta-arrow {
-      display: inline-block;
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .telegram-cta-btn:active {
-      transform: scale(0.985);
-    }
-
-    @keyframes pulseCta {
-      0%, 100% {
-        box-shadow:
-          0 8px 24px rgba(44, 163, 242, 0.32),
-          inset 0 1px 1px rgba(255, 255, 255, 0.35);
-      }
-      50% {
-        box-shadow:
-          0 8px 32px rgba(56, 189, 248, 0.52),
-          inset 0 1px 1px rgba(255, 255, 255, 0.45);
-      }
-    }
-
-    /* 3-Step Flow Boxes */
+    /* 3-Step Flow */
     .step-box {
       width: 48px;
       height: 48px;
-      border-radius: 13px;
-      background: #101f33;
-      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 14px;
+      background: rgba(15, 31, 52, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
       position: relative;
       z-index: 2;
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .step-item:hover .step-box {
-      transform: translateY(-3px) scale(1.05);
-      border-color: rgba(56, 189, 248, 0.45);
-      box-shadow: 0 8px 18px rgba(56, 189, 248, 0.16);
+      transform: translateY(-3px) scale(1.06);
+      border-color: rgba(56, 189, 248, 0.55);
+      box-shadow: 0 10px 22px rgba(56, 189, 248, 0.22);
     }
 
-    /* Highlighted 3rd step box with cyan border & subtle breathing glow */
     .step-box-active {
-      border: 1.5px solid rgba(56, 189, 248, 0.55);
-      box-shadow:
-        0 0 16px rgba(56, 189, 248, 0.18),
-        0 4px 12px rgba(0, 0, 0, 0.25);
-      animation: activeStepPulse 3s ease-in-out infinite;
+      border: 1.5px solid rgba(34, 197, 94, 0.65);
+      box-shadow: 0 0 18px rgba(34, 197, 94, 0.25);
     }
 
-    @keyframes activeStepPulse {
-      0%, 100% {
-        box-shadow:
-          0 0 14px rgba(56, 189, 248, 0.18),
-          0 4px 12px rgba(0, 0, 0, 0.25);
-      }
-      50% {
-        box-shadow:
-          0 0 22px rgba(56, 189, 248, 0.36),
-          0 4px 12px rgba(0, 0, 0, 0.25);
-      }
-    }
-
-    /* Connecting lines between the 3 step boxes with traveling light pulse */
-    .step-line-1 {
-      height: 2px;
-      background: linear-gradient(90deg, rgba(56, 189, 248, 0.25) 0%, #22c55e 100%);
-      overflow: hidden;
-    }
-
-    .step-line-2 {
+    .step-line-1, .step-line-2 {
       height: 2px;
       background: rgba(255, 255, 255, 0.1);
       overflow: hidden;
     }
 
-    .step-line-1::after,
-    .step-line-2::after {
+    .step-line-1::after, .step-line-2::after {
       content: '';
       position: absolute;
       top: 0;
-      left: -40%;
-      width: 40%;
+      left: -45%;
+      width: 45%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, #38bdf8, #ffffff, transparent);
-      animation: lineTravel 2.8s linear infinite;
+      background: linear-gradient(90deg, transparent, #38bdf8, #22c55e, transparent);
+      animation: linePulse 1.9s linear infinite;
     }
 
-    .step-line-2::after {
-      animation-delay: 1.4s;
+    .step-line-2::after { animation-delay: 0.95s; }
+
+    @keyframes linePulse {
+      0% { left: -45%; }
+      100% { left: 115%; }
     }
 
-    @keyframes lineTravel {
-      0% {
-        left: -45%;
-      }
-      100% {
-        left: 115%;
-      }
-    }
-
-    /* 2x2 Feature Cards */
+    /* Feature Grid Cards */
     .feature-card {
-      background: rgba(17, 32, 52, 0.65);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(15, 29, 49, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.09);
       border-radius: 16px;
       padding: 13px 14px;
       display: flex;
       align-items: center;
-      gap: 12px;
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+      gap: 11px;
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .feature-card:hover {
-      transform: translateY(-2.5px);
-      background: rgba(22, 41, 66, 0.9);
-      border-color: rgba(56, 189, 248, 0.32);
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28), 0 0 14px rgba(56, 189, 248, 0.12);
+      transform: translateY(-3px);
+      background: rgba(22, 42, 70, 0.92);
+      border-color: rgba(56, 189, 248, 0.42);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35), 0 0 16px rgba(56, 189, 248, 0.15);
     }
 
     .feature-icon-badge {
       width: 38px;
       height: 38px;
       min-width: 38px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.09);
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: transform 0.25s ease, background-color 0.25s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease;
     }
 
     .feature-card:hover .feature-icon-badge {
-      transform: scale(1.08);
-      background: rgba(56, 189, 248, 0.12);
+      transform: scale(1.1) rotate(-3deg);
+      background: rgba(56, 189, 248, 0.18);
+    }
+
+    /* Bottom-Right Promotion Trigger */
+    .promo-trigger {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 9999px;
+      background: rgba(12, 26, 44, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      color: #f1f5f9;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.52), 0 0 16px rgba(56, 189, 248, 0.12);
+      backdrop-filter: blur(10px);
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .promo-trigger:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.8);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6), 0 0 22px rgba(56, 189, 248, 0.28);
+    }
+
+    /* Modal Backdrop & Card */
+    .promo-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(2, 6, 12, 0.76);
+      backdrop-filter: blur(8px);
+    }
+
+    .promo-modal {
+      width: 100%;
+      max-width: 365px;
+      border-radius: 24px;
+      background: linear-gradient(165deg, #162d4b 0%, #0a1626 100%);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 28px 68px rgba(0, 0, 0, 0.82), 0 0 28px rgba(56, 189, 248, 0.15);
+      padding: 22px;
+      position: relative;
+      animation: cardEnter 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
   </style>
 </head>
 <body class="p-3 sm:p-5">
 
-  <!-- Main Centered Landing Card -->
-  <main class="landing-card px-5 pt-7 pb-6 sm:px-7">
+  <!-- High-End Background Layers -->
+  <div class="bg-mesh">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+  <div class="bg-grid"></div>
 
-    <!-- Subtle Decorative Background Dots -->
-    <span class="particle" style="top: 18%; left: 13%; animation-delay: 0s;"></span>
-    <span class="particle" style="top: 37%; right: 16%; animation-delay: 1.8s; width: 3px; height: 3px;"></span>
-    <span class="particle" style="bottom: 30%; left: 10%; animation-delay: 3.1s; width: 3px; height: 3px;"></span>
-    <span class="particle" style="bottom: 10%; right: 13%; animation-delay: 2.2s;"></span>
+  <!-- Main Card -->
+  <main id="landingCard" class="landing-card px-5 pt-7 pb-6 sm:px-7">
+    <div class="card-inner">
 
-    <!-- 1. Top Circular Profile Avatar with Glowing Gradient Ring -->
-    <div class="avatar-wrapper anim-stagger-1">
-      <!-- Outer dashed rotating ring -->
-      <div class="avatar-dashed-ring"></div>
-
-      <!-- Glowing gradient ring -->
-      <div class="avatar-gradient-ring">
-        <div class="avatar-inner-gap">
-          <!-- PASTE YOUR IMAGE LINK IN src="..." BELOW -->
-          <img
-            src="jiga.jpeg"
-            alt="Gujrati Trader Profile"
-            class="avatar-img"
-            onerror="this.onerror=null; this.src='https://placehold.co/260x260/162a45/38bdf8?text=GT';"
-          />
+      <!-- 1. Avatar -->
+      <div class="avatar-wrapper anim-1">
+        <div class="avatar-orbit-outer">
+          <span class="avatar-orbit-dot"></span>
         </div>
-      </div>
-
-      <!-- Bottom-right glowing green status dot -->
-      <span class="status-dot" title="Active Channel"></span>
-    </div>
-
-    <!-- 2. "DAILY UPDATES" Pill Badge -->
-    <div class="flex justify-center mt-4 anim-stagger-2">
-      <div class="updates-pill">
-        <span class="updates-pill-dot"></span>
-        <span class="text-[11px] font-bold tracking-[0.08em] text-white uppercase">
-          DAILY UPDATES
-        </span>
-      </div>
-    </div>
-
-    <!-- 3. Main Heading -->
-    <h1 class="main-heading text-center mt-3.5 anim-stagger-3">
-      GUJRATI TRADER
-    </h1>
-
-    <!-- 4. Primary Telegram Call-to-Action Button -->
-    <div class="mt-4 anim-stagger-4">
-      <div class="cta-outer-halo">
-        <a
-          href="https://t.me/+a_e_WArQFlYwNDFl"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="telegram-cta-btn"
-        >
-          <!-- White Circular Telegram Paper-Plane Icon -->
-          <span class="w-7 h-7 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm">
-            <svg class="w-4 h-4 text-[#2ca3f2] -ml-0.5" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
-            </svg>
-          </span>
-
-          <span>JOIN Telegram Channel <span class="cta-arrow">&rarr;</span></span>
-        </a>
-      </div>
-    </div>
-
-    <!-- 5. Subtext directly below button -->
-    <div class="flex items-center justify-center gap-1.5 mt-3 text-[12.5px] text-[#94a3b8] anim-stagger-5">
-      <!-- Small Gold Padlock Icon -->
-      <svg class="w-3.5 h-3.5 text-[#f59e0b] shrink-0" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
-      </svg>
-      <span>Opens in the Telegram app &middot; Free</span>
-    </div>
-
-    <!-- 6. 3-Step Horizontal Flow Diagram -->
-    <div class="mt-6 px-2 anim-stagger-6">
-      <div class="relative flex items-start justify-between">
-
-        <!-- Connecting Line 1 (Step 1 to Step 2) -->
-        <div class="step-line-1 absolute top-[24px] left-[18%] right-[52%] z-0"></div>
-        <!-- Connecting Line 2 (Step 2 to Step 3) -->
-        <div class="step-line-2 absolute top-[24px] left-[52%] right-[18%] z-0"></div>
-
-        <!-- Step 1: Tap the button -->
-        <div class="step-item flex flex-col items-center text-center w-1/3 z-10 cursor-default">
-          <div class="step-box">
-            <!-- Pointing Hand SVG matching screenshot -->
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-              <path d="M10 3.5C10 2.67157 10.6716 2 11.5 2C12.3284 2 13 2.67157 13 3.5V10.5H14.2C14.8 10.5 15.3 10.8 15.5 11.2C15.8 11.1 16.2 11 16.6 11C17.4 11 18.1 11.5 18.3 12.2C18.5 12.1 18.8 12 19.1 12C20.1 12 20.9 12.8 20.9 13.8V16.5C20.9 19.5 18.5 22 15.5 22H12.2C10.3 22 8.6 21.1 7.6 19.5L5.3 15.8C4.8 15.1 5.1 14.1 5.9 13.7C6.6 13.4 7.4 13.6 7.8 14.2L9.5 16.5V3.5H10Z" fill="#FBBF24"/>
-            </svg>
+        <div class="avatar-gradient-ring">
+          <div class="avatar-inner-gap">
+            <img
+              src="jiga.jpeg"
+              alt="Gujrati Trader Profile"
+              class="avatar-img"
+              onerror="this.onerror=null; this.src='https://placehold.co/260x260/162a45/38bdf8?text=GT';"
+            />
           </div>
-          <span class="mt-2.5 text-[11.5px] leading-[1.3] text-[#94a3b8] font-medium">
-            Tap the<br />button
+        </div>
+        <span class="status-dot" title="Live Channel"></span>
+      </div>
+
+      <!-- 2. Badge -->
+      <div class="flex justify-center mt-4 anim-2">
+        <div class="updates-pill">
+          <span class="updates-pill-dot"></span>
+          <span class="text-[11px] font-bold tracking-[0.09em] text-white uppercase">
+            DAILY UPDATES
           </span>
         </div>
+      </div>
 
-        <!-- Step 2: Request to Join -->
-        <div class="step-item flex flex-col items-center text-center w-1/3 z-10 cursor-default">
-          <div class="step-box">
-            <!-- Inbox/Envelope with Pink Arrow SVG matching screenshot -->
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-              <rect x="4" y="9" width="16" height="11" rx="2" fill="#E2E8F0"/>
-              <path d="M4 11L12 16L20 11" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M12 3V11M12 11L9 8M12 11L15 8" stroke="#F43F5E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+      <!-- 3. Heading -->
+      <h1 class="main-heading text-center mt-3.5 anim-3">
+        GUJRATI TRADER
+      </h1>
+
+      <!-- Honeypot -->
+      <input type="text" id="websiteTrap" name="website_trap" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <!-- 4. Anti-Bot Tick Verification -->
+      <div class="mt-4 anim-4">
+        <div id="antiBotBox" class="antibot-box">
+          <div class="flex items-center gap-3">
+            <button
+              type="button"
+              id="antiBotTickBtn"
+              class="antibot-tick-btn"
+              aria-label="Verify you are a human"
+              aria-pressed="false"
+            >
+              <svg id="antiBotCheckIcon" class="w-4 h-4 text-white hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </button>
+            <div class="leading-tight">
+              <div id="antiBotTitle" class="text-[12.5px] font-bold text-white">
+                Tick to verify real member
+              </div>
+              <div id="antiBotStatus" class="text-[10.5px] text-[#94a3b8]">
+                Anti-bot & fake-click shield active
+              </div>
+            </div>
           </div>
-          <span class="mt-2.5 text-[11.5px] leading-[1.3] text-[#94a3b8] font-medium">
-            Request<br />to Join
+          <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-400/30">
+            Shield
           </span>
         </div>
-
-        <!-- Step 3: Get approved -->
-        <div class="step-item flex flex-col items-center text-center w-1/3 z-10 cursor-default">
-          <div class="step-box step-box-active">
-            <!-- Green Rounded Checkmark Badge SVG -->
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-              <rect x="3" y="3" width="18" height="18" rx="4" fill="#22C55E"/>
-              <path d="M8 12.5L10.8 15.3L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <span class="mt-2.5 text-[11.5px] leading-[1.3] text-[#94a3b8] font-medium">
-            Get<br />approved
-          </span>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- 7. 2x2 Feature Grid -->
-    <div class="grid grid-cols-2 gap-3 mt-6 anim-stagger-7">
-
-      <!-- Card 1: Daily Market Update -->
-      <div class="feature-card">
-        <div class="feature-icon-badge">
-          <!-- Colorful Bar Chart Icon -->
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-            <rect x="3" y="3" width="18" height="18" rx="3" fill="#E2E8F0"/>
-            <rect x="6.5" y="11" width="2.5" height="7" rx="0.8" fill="#22C55E"/>
-            <rect x="10.75" y="7" width="2.5" height="11" rx="0.8" fill="#EF4444"/>
-            <rect x="15" y="9.5" width="2.5" height="8.5" rx="0.8" fill="#3B82F6"/>
-          </svg>
-        </div>
-        <div class="text-[12.5px] font-semibold leading-[1.3] text-white">
-          Daily Market<br />Update
-        </div>
       </div>
 
-      <!-- Card 2: Trading Learning -->
-      <div class="feature-card">
-        <div class="feature-icon-badge">
-          <!-- Stacked Colorful Layers/Books Icon -->
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-            <rect x="9" y="8" width="9" height="11" rx="1.5" fill="#60A5FA"/>
-            <rect x="7" y="6.5" width="9" height="11" rx="1.5" fill="#F87171"/>
-            <rect x="5" y="5" width="9" height="11" rx="1.5" fill="#4ADE80"/>
-          </svg>
+      <!-- 5. Primary Telegram CTA -->
+      <div class="mt-3 anim-4">
+        <div class="cta-outer-halo">
+          <button
+            type="button"
+            id="telegramJoinBtn"
+            data-tg-url="https://t.me/+a_e_WArQFlYwNDFl"
+            class="telegram-cta-btn is-locked"
+          >
+            <span class="w-7 h-7 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm">
+              <svg class="w-4 h-4 text-[#0ea5e9] -ml-0.5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+              </svg>
+            </span>
+            <span id="telegramBtnLabel">Verify Tick to Join <span class="cta-arrow">→</span></span>
+          </button>
         </div>
-        <div class="text-[12.5px] font-semibold leading-[1.3] text-white">
-          Trading<br />Learning
-        </div>
+        <p id="guardFeedback" class="mt-2 text-center text-[11px] font-medium text-amber-300/95 hidden"></p>
       </div>
 
-      <!-- Card 3: Risk Management -->
-      <div class="feature-card">
-        <div class="feature-icon-badge">
-          <!-- Blue Shield Icon -->
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-            <path d="M12 2.5L4.5 5.8V11.5C4.5 16.3 7.7 20.7 12 21.8C16.3 20.7 19.5 16.3 19.5 11.5V5.8L12 2.5Z" fill="#38BDF8"/>
-            <path d="M12 2.5V21.8C16.3 20.7 19.5 16.3 19.5 11.5V5.8L12 2.5Z" fill="#0284C7"/>
-          </svg>
-        </div>
-        <div class="text-[12.5px] font-semibold leading-[1.3] text-white">
-          Risk<br />Management
-        </div>
-      </div>
-
-      <!-- Card 4: Learning Community -->
-      <div class="feature-card">
-        <div class="feature-icon-badge">
-          <!-- White Speech Bubble Icon -->
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-            <path d="M12 4C6.9 4 3 7.3 3 11.4C3 13.6 4.1 15.6 5.9 16.9L5 20L8.6 18.4C9.7 18.7 10.8 18.8 12 18.8C17.1 18.8 21 15.5 21 11.4C21 7.3 17.1 4 12 4Z" fill="#E2E8F0"/>
-          </svg>
-        </div>
-        <div class="text-[12.5px] font-semibold leading-[1.3] text-white">
-          Learning<br />Community
-        </div>
-      </div>
-
-    </div>
-
-    <!-- 8. Bottom Trust Footer Row -->
-    <footer class="mt-6 pt-1 flex items-center justify-center gap-4 sm:gap-5 text-[11.5px] text-[#94a3b8] anim-stagger-8">
-
-      <!-- Item 1: Secure link -->
-      <div class="flex items-center gap-1.5">
-        <svg class="w-3.5 h-3.5 text-[#f59e0b]" viewBox="0 0 24 24" fill="currentColor">
+      <!-- 6. Subtext -->
+      <div class="flex items-center justify-center gap-1.5 mt-3 text-[12px] text-[#94a3b8] anim-5">
+        <svg class="w-3.5 h-3.5 text-[#f59e0b] shrink-0" viewBox="0 0 24 24" fill="currentColor">
           <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
         </svg>
-        <span>Secure link</span>
+        <span>Opens in the Telegram app · Free</span>
       </div>
 
-      <!-- Item 2: Instant -->
-      <div class="flex items-center gap-1">
-        <svg class="w-3.5 h-3.5 text-[#f97316]" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
-        </svg>
-        <span>Instant</span>
+      <!-- 7. 3-Step Flow -->
+      <div class="mt-6 px-2 anim-6">
+        <div class="relative flex items-start justify-between">
+          <div class="step-line-1 absolute top-[24px] left-[18%] right-[52%] z-0"></div>
+          <div class="step-line-2 absolute top-[24px] left-[52%] right-[18%] z-0"></div>
+
+          <div class="step-item flex flex-col items-center text-center w-1/3 z-10 cursor-default">
+            <div class="step-box">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                <path d="M10 3.5C10 2.67157 10.6716 2 11.5 2C12.3284 2 13 2.67157 13 3.5V10.5H14.2C14.8 10.5 15.3 10.8 15.5 11.2C15.8 11.1 16.2 11 16.6 11C17.4 11 18.1 11.5 18.3 12.2C18.5 12.1 18.8 12 19.1 12C20.1 12 20.9 12.8 20.9 13.8V16.5C20.9 19.5 18.5 22 15.5 22H12.2C10.3 22 8.6 21.1 7.6 19.5L5.3 15.8C4.8 15.1 5.1 14.1 5.9 13.7C6.6 13.4 7.4 13.6 7.8 14.2L9.5 16.5V3.5H10Z" fill="#FBBF24"/>
+              </svg>
+            </div>
+            <span class="mt-2.5 text-[11.5px] leading-[1.3] text-[#cbd5e1] font-medium">
+              Tick & tap<br />the button
+            </span>
+          </div>
+
+          <div class="step-item flex flex-col items-center text-center w-1/3 z-10 cursor-default">
+            <div class="step-box">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="9" width="16" height="11" rx="2" fill="#E2E8F0"/>
+                <path d="M4 11L12 16L20 11" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M12 3V11M12 11L9 8M12 11L15 8" stroke="#F43F5E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="mt-2.5 text-[11.5px] leading-[1.3] text-[#cbd5e1] font-medium">
+              Request<br />to Join
+            </span>
+          </div>
+
+          <div class="step-item flex flex-col items-center text-center w-1/3 z-10 cursor-default">
+            <div class="step-box step-box-active">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="4" fill="#22C55E"/>
+                <path d="M8 12.5L10.8 15.3L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="mt-2.5 text-[11.5px] leading-[1.3] text-[#cbd5e1] font-medium">
+              Get<br />approved
+            </span>
+          </div>
+        </div>
       </div>
 
-      <!-- Item 3: No payment -->
-      <div class="flex items-center gap-1">
-        <svg class="w-3.5 h-3.5 text-[#94a3b8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="20 6 9 17 4 12"></polyline>
-        </svg>
-        <span>No payment</span>
+      <!-- 8. 2x2 Feature Grid -->
+      <div class="grid grid-cols-2 gap-3 mt-6 anim-7">
+        <div class="feature-card">
+          <div class="feature-icon-badge">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="18" height="18" rx="3" fill="#E2E8F0"/>
+              <rect x="6.5" y="11" width="2.5" height="7" rx="0.8" fill="#22C55E"/>
+              <rect x="10.75" y="7" width="2.5" height="11" rx="0.8" fill="#EF4444"/>
+              <rect x="15" y="9.5" width="2.5" height="8.5" rx="0.8" fill="#3B82F6"/>
+            </svg>
+          </div>
+          <div class="text-[12.5px] font-semibold leading-[1.3] text-white">Daily Market<br />Update</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-badge">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+              <rect x="9" y="8" width="9" height="11" rx="1.5" fill="#60A5FA"/>
+              <rect x="7" y="6.5" width="9" height="11" rx="1.5" fill="#F87171"/>
+              <rect x="5" y="5" width="9" height="11" rx="1.5" fill="#4ADE80"/>
+            </svg>
+          </div>
+          <div class="text-[12.5px] font-semibold leading-[1.3] text-white">Trading<br />Learning</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-badge">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.5L4.5 5.8V11.5C4.5 16.3 7.7 20.7 12 21.8C16.3 20.7 19.5 16.3 19.5 11.5V5.8L12 2.5Z" fill="#38BDF8"/>
+              <path d="M12 2.5V21.8C16.3 20.7 19.5 16.3 19.5 11.5V5.8L12 2.5Z" fill="#0284C7"/>
+            </svg>
+          </div>
+          <div class="text-[12.5px] font-semibold leading-[1.3] text-white">Risk<br />Management</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-badge">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+              <path d="M12 4C6.9 4 3 7.3 3 11.4C3 13.6 4.1 15.6 5.9 16.9L5 20L8.6 18.4C9.7 18.7 10.8 18.8 12 18.8C17.1 18.8 21 15.5 21 11.4C21 7.3 17.1 4 12 4Z" fill="#E2E8F0"/>
+            </svg>
+          </div>
+          <div class="text-[12.5px] font-semibold leading-[1.3] text-white">Learning<br />Community</div>
+        </div>
       </div>
 
-    </footer>
+      <!-- 9. Footer -->
+      <footer class="mt-6 pt-1 flex items-center justify-center gap-4 sm:gap-5 text-[11.5px] text-[#94a3b8] anim-8">
+        <div class="flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-[#f59e0b]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+          </svg>
+          <span>Secure link</span>
+        </div>
+        <div class="flex items-center gap-1">
+          <svg class="w-3.5 h-3.5 text-[#f97316]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+          </svg>
+          <span>Instant</span>
+        </div>
+        <div class="flex items-center gap-1">
+          <svg class="w-3.5 h-3.5 text-[#22c55e]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span>No payment</span>
+        </div>
+      </footer>
 
-    <!-- 9. Meta Ads & Educational/Financial Disclaimer -->
-    <div class="mt-4 pt-3.5 border-t border-white/[0.06] text-center space-y-2 text-[10.5px] leading-[1.45] text-[#64748b] anim-stagger-9">
-      <p>
-        <span class="font-semibold text-[#94a3b8]">Disclaimer:</span> This channel is strictly for educational and informational purposes only. We are not SEBI registered advisors and do not provide any buy/sell recommendations or guaranteed returns. Trading in financial markets involves risk; please consult a certified financial advisor before investing.
-      </p>
-      <p>
-        This site is not a part of the Facebook™ website or Facebook™ Inc. Additionally, this site is NOT endorsed by Facebook™ in any way. FACEBOOK™ is a trademark of FACEBOOK™, Inc.
-      </p>
+      <!-- 10. Disclaimers -->
+      <div class="mt-4 pt-3.5 border-t border-white/[0.08] text-center space-y-2 text-[10.5px] leading-[1.45] text-[#64748b] anim-9">
+        <p>
+          <span class="font-semibold text-[#94a3b8]">Disclaimer:</span> This channel is strictly for educational and informational purposes only. We are not SEBI registered advisors and do not provide any buy/sell recommendations or guaranteed returns. Trading in financial markets involves risk; please consult a certified financial advisor before investing.
+        </p>
+        <p>
+          This site is not a part of the Facebook™ website or Facebook™ Inc. Additionally, this site is NOT endorsed by Facebook™ in any way. FACEBOOK™ is a trademark of FACEBOOK™, Inc.
+        </p>
+      </div>
     </div>
-
   </main>
 
+  <!-- Right-Side Niche Promotion Link -->
+  <button type="button" id="promoTriggerBtn" class="promo-trigger" aria-haspopup="dialog" aria-controls="promoModal">
+    <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+    <span>Promotion · Digital Ads Experts</span>
+  </button>
+
+  <!-- Digital Ads Experts Popup Modal -->
+  <div id="promoModal" class="promo-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+    <div class="promo-modal">
+      <button
+        type="button"
+        id="promoCloseBtn"
+        class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center text-sm cursor-pointer transition"
+        aria-label="Close promotion popup"
+      >
+        ×
+      </button>
+
+      <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-sky-500/15 border border-sky-400/30 text-[10px] font-bold uppercase tracking-wider text-sky-300">
+        Promotion
+      </div>
+
+      <h2 id="promoTitle" class="mt-2.5 text-lg font-extrabold text-white">
+        Digital Ads Experts
+      </h2>
+      <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+        Meta Ads, high-converting landing pages, and growth support ke liye Digital Ads Experts Telegram channel join karein.
+      </p>
+
+      <a
+        href="https://t.me/+gJjF1IpPGOAxN2Y9"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mt-4 w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-[#0ea5e9] to-[#2563eb] hover:brightness-110 text-white text-sm font-bold shadow-lg shadow-sky-500/25 transition"
+      >
+        <span>Join Digital Ads Experts</span>
+        <span>→</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Dynamic Card Spotlight
+      const card = document.getElementById('landingCard');
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      });
+
+      // Anti-Bot & Fake-Click Shield
+      const pageLoadedAt = performance.now();
+      const tickBtn = document.getElementById('antiBotTickBtn');
+      const checkIcon = document.getElementById('antiBotCheckIcon');
+      const box = document.getElementById('antiBotBox');
+      const titleEl = document.getElementById('antiBotTitle');
+      const statusEl = document.getElementById('antiBotStatus');
+      const joinBtn = document.getElementById('telegramJoinBtn');
+      const btnLabel = document.getElementById('telegramBtnLabel');
+      const feedbackEl = document.getElementById('guardFeedback');
+      const trapEl = document.getElementById('websiteTrap');
+
+      const COOLDOWN_MS = 15000;
+      const MIN_DWELL_MS = 1000;
+      const STORAGE_KEY = 'gt_antibot_last_click';
+
+      let humanSignals = 0;
+      let isVerified = false;
+      let isVerifying = false;
+      let leadFired = false;
+
+      function markSignal() {
+        humanSignals = Math.min(humanSignals + 1, 10);
+      }
+
+      ['pointermove', 'touchstart', 'scroll', 'keydown'].forEach((ev) => {
+        window.addEventListener(ev, markSignal, { passive: true });
+      });
+
+      function showFeedback(msg, isError = true) {
+        feedbackEl.textContent = msg;
+        feedbackEl.classList.remove('hidden', 'text-amber-300/95', 'text-emerald-300/95');
+        feedbackEl.classList.add(isError ? 'text-amber-300/95' : 'text-emerald-300/95');
+      }
+
+      function isAutomatedBrowser() {
+        const ua = navigator.userAgent || '';
+        return (
+          navigator.webdriver === true ||
+          /headlesschrome|bot|crawler|spider|curl|wget|python-requests|phantomjs|selenium|playwright/i.test(ua)
+        );
+      }
+
+      tickBtn.addEventListener('click', (e) => {
+        if (!e.isTrusted || isVerified || isVerifying) return;
+        if (trapEl.value.trim() !== '') {
+          showFeedback('Automated request blocked.');
+          return;
+        }
+        if (isAutomatedBrowser()) {
+          showFeedback('Browser check failed. Open in a normal browser.');
+          return;
+        }
+
+        isVerifying = true;
+        tickBtn.classList.add('verifying');
+        titleEl.textContent = 'Checking human signals...';
+        statusEl.textContent = 'Verifying touch & timing';
+
+        const elapsed = performance.now() - pageLoadedAt;
+        const waitTime = Math.max(380, MIN_DWELL_MS - elapsed);
+
+        setTimeout(() => {
+          isVerifying = false;
+          isVerified = true;
+          tickBtn.classList.remove('verifying');
+          tickBtn.classList.add('checked');
+          tickBtn.setAttribute('aria-pressed', 'true');
+          checkIcon.classList.remove('hidden');
+          box.classList.add('verified');
+          titleEl.textContent = 'Human verified';
+          statusEl.textContent = 'Telegram join unlocked';
+
+          joinBtn.classList.remove('is-locked');
+          btnLabel.innerHTML = 'JOIN Telegram Channel <span class="cta-arrow">→</span>';
+          showFeedback('Verified. Tap JOIN Telegram Channel to continue.', false);
+        }, waitTime);
+      });
+
+      joinBtn.addEventListener('click', (e) => {
+        if (!e.isTrusted) return;
+        if (trapEl.value.trim() !== '' || isAutomatedBrowser()) {
+          showFeedback('Suspicious click blocked.');
+          return;
+        }
+        if (!isVerified) {
+          showFeedback('Pehle upar wale tick box par click karke verify karein.');
+          tickBtn.focus();
+          return;
+        }
+        if (humanSignals < 1) {
+          showFeedback('Move or tap on the screen once to confirm real user.');
+          return;
+        }
+
+        const now = Date.now();
+        const lastClick = Number(sessionStorage.getItem(STORAGE_KEY) || '0');
+        if (now - lastClick < COOLDOWN_MS) {
+          const left = Math.ceil((COOLDOWN_MS - (now - lastClick)) / 1000);
+          showFeedback(`Too many clicks. Please wait ${left}s.`);
+          return;
+        }
+
+        sessionStorage.setItem(STORAGE_KEY, String(now));
+
+        if (!leadFired && typeof window.fbq === 'function') {
+          window.fbq('track', 'Lead', { content_name: 'GUJRATI_TRADER_TG' });
+          leadFired = true;
+        }
+
+        const url = joinBtn.getAttribute('data-tg-url');
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      // Promotion Modal Controls
+      const promoTrigger = document.getElementById('promoTriggerBtn');
+      const promoModal = document.getElementById('promoModal');
+      const promoClose = document.getElementById('promoCloseBtn');
+
+      function openPromo() { promoModal.classList.remove('hidden'); }
+      function closePromo() { promoModal.classList.add('hidden'); }
+
+      promoTrigger.addEventListener('click', openPromo);
+      promoClose.addEventListener('click', closePromo);
+      promoModal.addEventListener('click', (e) => {
+        if (e.target === promoModal) closePromo();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !promoModal.classList.contains('hidden')) closePromo();
+      });
+    })();
+  </script>
 </body>
 </html>
